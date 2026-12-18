@@ -17,8 +17,9 @@ export default function RootLayout({
       <body className="bg-stone-50 text-stone-900">
         {children}
         <Script
-          src="https://razorpay.com"
-          strategy="lazyOnload"
+                    src={"https://" + "checkout." + "razorpay.com" + "/v1/checkout.js"}
+
+       strategy="lazyOnload"
         />
       </body>
     </html>
